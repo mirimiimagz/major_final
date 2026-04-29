@@ -1,0 +1,2579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barangay DataHub — Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top navigation bar -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="btn-back">&#8592;</a>
+      <span class="topbar-badge">DASHBOARD</span>
+    </div>
+    <a href="profile.html" class="user-avatar">&#128100;</a>
+  </div>
+
+  <!-- Page title -->
+  <div class="page-header">
+    <h1>Dashboard</h1>
+    <p>Overview of Barangay Cogon</p>
+  </div>
+
+  <div class="page-content">
+
+    <!-- 4 summary stat cards — fresh/empty -->
+    <div class="stat-row">
+
+      <div class="stat-card">
+        <div class="stat-label">&#128101; Total Population</div>
+        <div class="stat-number">0</div>
+        <div class="stat-sub">Male: 0 &nbsp;|&nbsp; Female: 0</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-label">&#127968; Households</div>
+        <div class="stat-number">0</div>
+        <div class="stat-sub">Owned: 0 &nbsp;|&nbsp; Rented: 0</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-label">&#128188; Livelihood Types</div>
+        <div class="stat-number">0</div>
+        <div class="stat-sub">Different occupations</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-label">&#127963; Infrastructure</div>
+        <div class="stat-number">0</div>
+        <div class="stat-sub">Buildings and facilities</div>
+      </div>
+
+    </div>
+
+    <!-- Livelihood Distribution + House Materials -->
+    <div class="two-col">
+
+      <div class="card">
+        <div class="card-title">Livelihood Distribution</div>
+        <div class="card-subtitle">Top occupations in the barangay</div>
+        <div class="empty-state">
+          <div class="empty-icon">&#128188;</div>
+          <p>No livelihood data yet.<br/>Add residents to see distribution.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">House Materials</div>
+        <div class="card-subtitle">Construction materials used</div>
+        <div class="empty-state">
+          <div class="empty-icon">&#127968;</div>
+          <p>No household data yet.<br/>Add residents to see materials.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Age Group + LGBTQ+ -->
+    <div class="two-col">
+
+      <div class="card">
+        <div class="card-title">Population by Age Group with Disability Status</div>
+        <div class="card-subtitle">Residents grouped by age range</div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Age Group</th>
+              <th style="text-align:right;">Count</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>0 – 6 months</td>          <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>7 months – 2 years old</td> <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>3 – 5 years old</td>        <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>6 – 12 years old</td>       <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>13 – 17 years old</td>      <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>18 – 59 years old</td>      <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>60 years old and above</td> <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr>
+              <td style="font-weight:700; border-top:1.5px solid #eaf2f6; padding-top:12px;">Total Population</td>
+              <td style="text-align:right; font-weight:800; color:#1a6278; border-top:1.5px solid #eaf2f6; padding-top:12px;">0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div class="card-title">LGBTQ+ Community</div>
+        <div class="card-subtitle">Identified members in the barangay</div>
+        <div class="empty-state">
+          <div class="empty-icon">&#127752;</div>
+          <p>No LGBTQ+ data yet.<br/>Add residents to see data.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Population by Sector -->
+    <div class="card">
+      <div class="card-title">Population by Sector</div>
+      <div class="card-subtitle">Key demographic sectors and civil status</div>
+      <div class="two-col" style="margin-bottom:0;">
+
+        <table class="data-table">
+          <tbody>
+            <tr><td>Labor Force</td>                                  <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>Unemployed</td>                                   <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>Out of School Children (OSC) (6–14 yrs)</td>     <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>Out of School Youth (OSY) (15–24 yrs)</td>       <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>Persons with Disabilities (PWDs)</td>             <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>Overseas Filipino Workers (OFWs)</td>             <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>Solo Parents</td>                                 <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+            <tr><td>Indigenous Peoples (IPs)</td>                     <td style="text-align:right; color:#1a6278; font-weight:600;">0</td></tr>
+          </tbody>
+        </table>
+
+        <div>
+          <p style="font-size:12px; font-weight:700; color:#4a6a7a; margin-bottom:10px; text-transform:uppercase; letter-spacing:0.5px;">Civil Status</p>
+          <table class="data-table">
+            <tbody>
+              <tr><td>Married</td>  <td style="text-align:right;">0</td></tr>
+              <tr><td>Single</td>   <td style="text-align:right;">0</td></tr>
+              <tr><td>Widowed</td>  <td style="text-align:right;">0</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:12px; font-weight:700; color:#4a6a7a; margin:16px 0 10px; text-transform:uppercase; letter-spacing:0.5px;">Citizenship</p>
+          <table class="data-table">
+            <tbody>
+              <tr><td>Filipino</td>  <td style="text-align:right;">0</td></tr>
+              <tr><td>Foreigner</td> <td style="text-align:right;">0</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="card">
+      <div class="card-title">Quick Actions</div>
+      <div class="card-subtitle">Common tasks to manage barangay data</div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="residents.html" class="btn btn-primary">&#43; Add Resident</a>
+        <a href="reports.html"   class="btn btn-outline">&#128196; Generate Report</a>
+        <a href="facilities.html" class="btn btn-outline">&#9881; Update Facilities</a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
+
+
+facilities.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barangay DataHub — Facilities</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="btn-back">&#8592;</a>
+      <span class="topbar-badge">FACILITIES</span>
+    </div>
+    <a href="profile.html" class="user-avatar">&#128100;</a>
+  </div>
+
+  <div class="page-header">
+    <h1>Facilities &amp; Infrastructure</h1>
+    <p>Manage barangay facilities and infrastructure</p>
+  </div>
+
+  <div class="page-content">
+
+    <div class="tab-bar">
+      <button class="tab-btn active" onclick="showTab('landwater', this)">Land &amp; Water</button>
+      <button class="tab-btn" onclick="showTab('utilities', this)">Utilities</button>
+      <button class="tab-btn" onclick="showTab('buildings', this)">Buildings</button>
+      <button class="tab-btn" onclick="showTab('facilities', this)">Facilities</button>
+      <button class="tab-btn" onclick="showTab('roads', this)">Road Network</button>
+    </div>
+
+
+    <!-- LAND & WATER TAB -->
+    <div id="tab-landwater">
+      <div class="two-col">
+
+        <div class="card">
+          <div class="card-title">Bodies of Land</div>
+          <div class="card-subtitle">Available land types in the barangay</div>
+          <div class="inline-form">
+            <div class="inline-form-group">
+              <label>Land Name</label>
+              <input type="text" placeholder="e.g., Rice Field Area" />
+            </div>
+            <div class="inline-form-group">
+              <label>Type</label>
+              <select>
+                <option>Residential</option><option>Agricultural</option>
+                <option>Forest</option><option>Commercial</option>
+              </select>
+            </div>
+            <div class="inline-form-group">
+              <label>Area (hectares)</label>
+              <input type="number" placeholder="0" />
+            </div>
+            <button class="btn btn-primary">&#43; Add Land</button>
+          </div>
+          <div class="empty-state">
+            <div class="empty-icon">&#127759;</div>
+            <p>No land records yet.<br/>Use the form above to add one.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Bodies of Water</div>
+          <div class="card-subtitle">Water sources in the barangay</div>
+          <div class="inline-form">
+            <div class="inline-form-group">
+              <label>Water Body Name</label>
+              <input type="text" placeholder="e.g., Main River" />
+            </div>
+            <div class="inline-form-group">
+              <label>Type</label>
+              <select>
+                <option>River</option><option>Creek</option>
+                <option>Lake</option><option>Spring</option>
+              </select>
+            </div>
+            <div class="inline-form-group">
+              <label>Description</label>
+              <input type="text" placeholder="Brief description" />
+            </div>
+            <button class="btn btn-primary">&#43; Add Water</button>
+          </div>
+          <div class="empty-state">
+            <div class="empty-icon">&#128167;</div>
+            <p>No water body records yet.<br/>Use the form above to add one.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- UTILITIES TAB -->
+    <div id="tab-utilities" style="display:none;">
+      <div class="card">
+        <div class="card-title">Infrastructure Utilities</div>
+        <div class="card-subtitle">Basic utilities and services available in the barangay</div>
+        <div class="two-col">
+          <div class="card" style="border:1.5px solid #eaf2f6;">
+            <div style="font-weight:700; margin-bottom:4px;">Electricity</div>
+            <div style="font-size:12px; color:#7a9aaa; margin-bottom:10px;">Power supply available</div>
+            <select><option>Available</option><option>Not Available</option></select>
+          </div>
+          <div class="card" style="border:1.5px solid #eaf2f6;">
+            <div style="font-weight:700; margin-bottom:4px;">Toilets</div>
+            <div style="font-size:12px; color:#7a9aaa; margin-bottom:10px;">Total number of toilets</div>
+            <input type="number" placeholder="0" />
+          </div>
+          <div class="card" style="border:1.5px solid #eaf2f6;">
+            <div style="font-weight:700; margin-bottom:4px;">Water Supply</div>
+            <div style="font-size:12px; color:#7a9aaa; margin-bottom:10px;">Clean water access</div>
+            <select><option>Available</option><option>Not Available</option></select>
+          </div>
+          <div class="card" style="border:1.5px solid #eaf2f6;">
+            <div style="font-weight:700; margin-bottom:4px;">Bath Facilities</div>
+            <div style="font-size:12px; color:#7a9aaa; margin-bottom:10px;">Total number of bath facilities</div>
+            <input type="number" placeholder="0" />
+          </div>
+          <div class="card" style="border:1.5px solid #eaf2f6;">
+            <div style="font-weight:700; margin-bottom:4px;">Waste Management</div>
+            <div style="font-size:12px; color:#7a9aaa; margin-bottom:10px;">Garbage collection</div>
+            <select><option>Available</option><option>Not Available</option></select>
+          </div>
+        </div>
+        <button class="btn btn-primary" style="margin-top:8px;">&#128190; Save Utilities</button>
+      </div>
+    </div>
+
+
+    <!-- BUILDINGS TAB -->
+    <div id="tab-buildings" style="display:none;">
+      <div class="card">
+        <div class="card-title">Buildings &amp; Infrastructure</div>
+        <div class="card-subtitle">Major buildings and facilities in the barangay</div>
+        <div class="inline-form">
+          <div class="inline-form-group">
+            <label>Building Name</label>
+            <input type="text" placeholder="e.g., Barangay Health Center" />
+          </div>
+          <div class="inline-form-group">
+            <label>Type</label>
+            <select>
+              <option>Health Facility</option><option>Educational</option>
+              <option>Emergency</option><option>Government</option>
+            </select>
+          </div>
+          <div class="inline-form-group">
+            <label>Status</label>
+            <select>
+              <option>Operational</option><option>Under Repair</option><option>Closed</option>
+            </select>
+          </div>
+          <button class="btn btn-primary">&#43; Add</button>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">&#127963;</div>
+          <p>No building records yet.<br/>Use the form above to add one.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- FACILITIES TAB -->
+    <div id="tab-facilities" style="display:none;">
+      <div class="card">
+        <div class="card-title">Primary Facilities &amp; Services</div>
+        <div class="card-subtitle">Community facilities and services</div>
+        <div class="inline-form">
+          <div class="inline-form-group">
+            <label>Facility Name</label>
+            <input type="text" placeholder="e.g., Multi-Purpose Hall" />
+          </div>
+          <div class="inline-form-group">
+            <label>Type</label>
+            <select>
+              <option>Community</option><option>Security</option>
+              <option>Transport</option><option>Health</option>
+            </select>
+          </div>
+          <div class="inline-form-group">
+            <label>Quantity</label>
+            <input type="number" placeholder="1" />
+          </div>
+          <button class="btn btn-primary">&#43; Add</button>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">&#127970;</div>
+          <p>No facility records yet.<br/>Use the form above to add one.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ROAD NETWORK TAB -->
+    <div id="tab-roads" style="display:none;">
+      <div class="card">
+        <div class="card-title">Road Network</div>
+        <div class="card-subtitle">Road infrastructure and maintenance status</div>
+        <div class="inline-form">
+          <div class="inline-form-group">
+            <label>Road Type</label>
+            <select>
+              <option>Concrete</option><option>Gravel</option><option>Dirt Road</option>
+            </select>
+          </div>
+          <div class="inline-form-group">
+            <label>Length (km)</label>
+            <input type="number" placeholder="0" />
+          </div>
+          <div class="inline-form-group">
+            <label>Maintenance Status</label>
+            <select>
+              <option>Good</option><option>Fair</option><option>Poor</option>
+            </select>
+          </div>
+          <button class="btn btn-primary">&#43; Add</button>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">&#128739;</div>
+          <p>No road network records yet.<br/>Use the form above to add one.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function showTab(name, btn) {
+      ['landwater','utilities','buildings','facilities','roads'].forEach(function(t) {
+        document.getElementById('tab-' + t).style.display = 'none';
+      });
+      document.getElementById('tab-' + name).style.display = 'block';
+      document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
+
+
+home.css
+/* =============================================
+   HOME / MENU PAGE
+   ============================================= */
+
+body {
+  background: linear-gradient(160deg, #c8e4f0 0%, #dbedf5 60%, #b8d8e8 100%);
+}
+
+/* Top bar */
+.home-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 40px;
+}
+
+/* Brand name */
+.home-brand {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a5f7a;
+  letter-spacing: -0.3px;
+}
+
+/* Wrapper to center the grid */
+.home-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 40px 60px;
+}
+
+/* Subtitle under the grid */
+.home-subtitle {
+  font-size: 13px;
+  color: #7a9aaa;
+  margin-bottom: 28px;
+  font-weight: 500;
+}
+
+/* 2-column grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  width: 100%;
+  max-width: 860px;
+}
+
+/* Each big menu button */
+.menu-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #1a6278, #0f4a5e);
+  color: #fff;
+  border-radius: 18px;
+  padding: 38px 20px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 6px 20px rgba(26, 98, 120, 0.25);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.menu-btn:hover {
+  background: linear-gradient(135deg, #145268, #0a3e50);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(26, 98, 120, 0.35);
+}
+
+/* Icon inside the menu button */
+.menu-btn .menu-icon {
+  font-size: 26px;
+  opacity: 0.9;
+}
+
+-=--------------------------------------------------------------------------------------------------
+home.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barangay DataHub — Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+
+  <!-- Top bar: brand name + user avatar -->
+  <div class="home-topbar">
+    <h2 class="home-brand">Barangay DataHub</h2>
+    <!-- User avatar links to profile page -->
+    <a href="profile.html" class="user-avatar">&#128100;</a>
+  </div>
+
+  <div class="home-body">
+    <p class="home-subtitle">Select a module to get started</p>
+
+    <!-- 6 navigation buttons in 2-column grid -->
+    <div class="menu-grid">
+
+      <a href="dashboard.html" class="menu-btn">
+        <span class="menu-icon">&#128202;</span>
+        DASHBOARD
+      </a>
+
+      <a href="residents.html" class="menu-btn">
+        <span class="menu-icon">&#128101;</span>
+        RESIDENTS
+      </a>
+
+      <a href="facilities.html" class="menu-btn">
+        <span class="menu-icon">&#127963;</span>
+        FACILITIES
+      </a>
+
+      <a href="institutions.html" class="menu-btn">
+        <span class="menu-icon">&#127970;</span>
+        INSTITUTIONS
+      </a>
+
+      <a href="reports.html" class="menu-btn">
+        <span class="menu-icon">&#128196;</span>
+        REPORTS
+      </a>
+
+      <a href="settings.html" class="menu-btn">
+        <span class="menu-icon">&#9881;</span>
+        SETTINGS
+      </a>
+
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+intitutions.html
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barangay DataHub — Institutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="btn-back">&#8592;</a>
+      <span class="topbar-badge">INSTITUTIONS</span>
+    </div>
+    <a href="profile.html" class="user-avatar">&#128100;</a>
+  </div>
+
+  <div class="page-header">
+    <h1>Institutions &amp; Human Resources</h1>
+    <p>Manage organizations and professionals</p>
+  </div>
+
+  <div class="page-content">
+
+    <div class="tab-bar">
+      <button class="tab-btn active" onclick="showTab('institutions', this)">Institutions</button>
+      <button class="tab-btn" onclick="showTab('medical', this)">Medical Staff</button>
+      <button class="tab-btn" onclick="showTab('professionals', this)">Other Professionals</button>
+    </div>
+
+
+    <!-- INSTITUTIONS TAB -->
+    <div id="tab-institutions">
+      <div class="card">
+        <div class="card-title">Institutions &amp; Sectors</div>
+        <div class="card-subtitle">Community organizations and groups</div>
+
+        <div class="card" style="border:1.5px solid #eaf2f6; padding:16px; margin-bottom:16px;">
+          <div class="two-col" style="margin-bottom:12px;">
+            <div>
+              <label class="settings-label">Organization Name</label>
+              <input type="text" placeholder="e.g., Women's Association" />
+            </div>
+            <div>
+              <label class="settings-label">President</label>
+              <input type="text" placeholder="President's full name" />
+            </div>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; margin-bottom:14px;">
+            <div>
+              <label class="settings-label">Members</label>
+              <input type="number" placeholder="0" />
+            </div>
+            <div>
+              <label class="settings-label">Status</label>
+              <select><option>Active</option><option>Inactive</option></select>
+            </div>
+            <div>
+              <label class="settings-label">Programs</label>
+              <input type="text" placeholder="e.g., Health, Education" />
+            </div>
+          </div>
+          <button class="btn btn-primary" style="width:100%; justify-content:center;">&#43; Add Institution</button>
+        </div>
+
+        <div class="empty-state">
+          <div class="empty-icon">&#127970;</div>
+          <p>No institutions added yet.<br/>Use the form above to add one.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- MEDICAL STAFF TAB -->
+    <div id="tab-medical" style="display:none;">
+      <div class="card">
+        <div class="card-title">Medical &amp; Healthcare Staff</div>
+        <div class="card-subtitle">Health workers, nurses, and midwives</div>
+        <div class="inline-form">
+          <div class="inline-form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Full name" />
+          </div>
+          <div class="inline-form-group">
+            <label>Position</label>
+            <select>
+              <option>Health Worker</option><option>Nurse</option>
+              <option>Midwife</option><option>Doctor</option>
+            </select>
+          </div>
+          <div class="inline-form-group">
+            <label>Contact Number</label>
+            <input type="tel" placeholder="09XX XXX XXXX" />
+          </div>
+          <button class="btn btn-primary">&#43; Add</button>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">&#129658;</div>
+          <p>No medical staff added yet.<br/>Use the form above to add one.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- OTHER PROFESSIONALS TAB -->
+    <div id="tab-professionals" style="display:none;">
+      <div class="card">
+        <div class="card-title">Other Professionals</div>
+        <div class="card-subtitle">Teachers, carpenters, electricians, and other skilled workers</div>
+        <div class="inline-form">
+          <div class="inline-form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Full name" />
+          </div>
+          <div class="inline-form-group">
+            <label>Profession</label>
+            <select>
+              <option>Teacher</option><option>Carpenter</option>
+              <option>Electrician</option><option>Plumber</option>
+            </select>
+          </div>
+          <div class="inline-form-group">
+            <label>Contact Number</label>
+            <input type="tel" placeholder="09XX XXX XXXX" />
+          </div>
+          <button class="btn btn-primary">&#43; Add</button>
+        </div>
+        <div class="empty-state">
+          <div class="empty-icon">&#128295;</div>
+          <p>No professionals added yet.<br/>Use the form above to add one.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function showTab(name, btn) {
+      ['institutions','medical','professionals'].forEach(function(t) {
+        document.getElementById('tab-' + t).style.display = 'none';
+      });
+      document.getElementById('tab-' + name).style.display = 'block';
+      document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
+
+login.css
+/* =============================================
+   LOGIN PAGE
+   ============================================= */
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(160deg, #c8e4f0 0%, #dbedf5 50%, #b8d8e8 100%);
+  min-height: 100vh;
+}
+
+/* Barangay DataHub title above the card */
+.login-title {
+  font-size: 30px;
+  font-weight: 800;
+  color: #1a5f7a;
+  margin-bottom: 32px;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+/* The login form card */
+.login-card {
+  background: rgba(168, 205, 218, 0.75);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  padding: 40px 44px;
+  width: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 20px 60px rgba(26, 98, 120, 0.2),
+              0 1px 0 rgba(255,255,255,0.6) inset;
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* Circle user icon at top */
+.login-icon {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2.5px solid #1a6278;
+  background: rgba(255,255,255,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  box-shadow: 0 8px 24px rgba(26, 98, 120, 0.15);
+}
+
+/* Labels */
+.field-label {
+  align-self: flex-start;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #1a4a5a;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: -6px;
+}
+
+/* Override input for login card */
+.login-card input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1.5px solid rgba(255,255,255,0.6);
+  text-align: center;
+  padding: 13px;
+  font-size: 14px;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  color: #1a3a4a;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(4px);
+  outline: none;
+  transition: all 0.2s;
+}
+.login-card input:focus {
+  border-color: #1a6278;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(26, 98, 120, 0.12);
+}
+.login-card input::placeholder {
+  color: #a0b8c4;
+}
+
+/* Full-width login button */
+.login-btn {
+  width: 100%;
+  justify-content: center;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-top: 8px;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Forgot password link */
+.forgot-link {
+  font-size: 13px;
+  color: #1a4a5a;
+  text-decoration: none;
+  margin-top: 4px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+.forgot-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+=-------------------------------------------------------------------------------------------
+
+login.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barangay DataHub — Login</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+
+  <h1 class="login-title">Barangay DataHub</h1>
+
+  <div class="login-card">
+
+    <!-- User icon circle -->
+    <div class="login-icon">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none"
+           stroke="#1a6278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="8" r="4"/>
+        <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+      </svg>
+    </div>
+
+    <label class="field-label">Username</label>
+    <input type="text" placeholder="Enter username" />
+
+    <label class="field-label">Password</label>
+    <input type="password" placeholder="Enter password" />
+
+    <!-- Links to home page -->
+    <a href="home.html" class="btn btn-primary login-btn">LOGIN</a>
+
+    <a href="#" class="forgot-link">Forgot Password?</a>
+
+  </div>
+
+</body>
+</html>
+
+
+profile.css
+/* =============================================
+   PROFILE PAGE
+   ============================================= */
+
+/* Hero banner at the top of the profile card */
+.profile-banner {
+  height: 110px;
+  background: linear-gradient(135deg, #1a6278, #3a9abc, #0f4a5e);
+  border-radius: 14px 14px 0 0;
+  position: relative;
+}
+
+/* Avatar circle overlapping the banner */
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  background: linear-gradient(135deg, #e8f4f8, #c8dde8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  color: #1a6278;
+  position: absolute;
+  bottom: -45px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 8px 24px rgba(26, 98, 120, 0.2);
+}
+
+/* Card body below the banner */
+.profile-card-body {
+  background: #fff;
+  border-radius: 0 0 14px 14px;
+  padding: 56px 32px 32px;
+  border: 1px solid #eaf2f6;
+  border-top: none;
+}
+
+/* Name displayed at top of card body */
+.profile-name {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 800;
+  color: #1a3a4a;
+  margin-bottom: 4px;
+}
+.profile-role-tag {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: #7a9aaa;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 28px;
+}
+
+/* Section divider with label */
+.profile-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #7a9aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1.5px solid #eaf2f6;
+}
+
+/* Each field row: label + input */
+.profile-field {
+  margin-bottom: 16px;
+}
+.profile-field label {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #7a9aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+/* Logout button — red, full width */
+.btn-logout {
+  width: 100%;
+  justify-content: center;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 13px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+
+profile.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barangay DataHub — Profile</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="profile.css" />
+</head>
+<body>
+
+  <!-- Top navigation bar -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="btn-back">&#8592;</a>
+      <span class="topbar-badge">PROFILE</span>
+    </div>
+    <!-- Avatar links back to itself (current page) -->
+    <a href="profile.html" class="user-avatar">&#128100;</a>
+  </div>
+
+  <div class="page-content" style="max-width: 560px; margin: 0 auto; padding-top: 28px;">
+
+    <!-- Profile card: banner + body -->
+    <div style="border-radius: 14px; overflow: hidden; box-shadow: 0 8px 30px rgba(26,98,120,0.12); margin-bottom: 20px;">
+
+      <!-- Colored banner at the top -->
+      <div class="profile-banner">
+        <!-- Avatar overlaps banner and body -->
+        <div class="profile-avatar">&#128100;</div>
+      </div>
+
+      <!-- Card body with all fields -->
+      <div class="profile-card-body">
+
+        <!-- Shown name and role (filled dynamically by the system) -->
+        <div class="profile-name">—</div>
+        <div class="profile-role-tag">Barangay Official</div>
+
+        <!-- Account Information section -->
+        <div class="profile-section-title">Account Information</div>
+
+        <div class="profile-field">
+          <label>Barangay Official (Role)</label>
+          <input type="text" placeholder="e.g., Captain, Secretary, Health Worker" />
+        </div>
+
+        <div class="profile-field">
+          <label>Name</label>
+          <input type="text" placeholder="Enter full name" />
+        </div>
+
+        <div class="profile-field">
+          <label>Email Address</label>
+          <input type="email" placeholder="Enter email address" />
+        </div>
+
+        <div class="profile-field">
+          <label>Contact</label>
+          <input type="tel" placeholder="+63 9XX XXX XXXX" />
+        </div>
+
+        <!-- Security section -->
+        <div class="profile-section-title" style="margin-top: 8px;">Security</div>
+
+        <div class="profile-field">
+          <label>Password</label>
+          <input type="password" placeholder="Enter new password to change" />
+        </div>
+
+        <!-- Save button -->
+        <button class="btn btn-primary" style="width:100%; justify-content:center; margin-bottom:12px; padding:13px; font-size:14px; letter-spacing:1px;">
+          &#128190; Save Changes
+        </button>
+
+        <div class="divider"></div>
+
+        <!-- Logout -->
+        <a href="login.html" class="btn btn-danger btn-logout">&#128682; LOGOUT</a>
+
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
+
+
+reports.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barangay DataHub — Reports</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="btn-back">&#8592;</a>
+      <span class="topbar-badge">REPORTS</span>
+    </div>
+    <a href="profile.html" class="user-avatar">&#128100;</a>
+  </div>
+
+  <!-- Page title + export buttons -->
+  <div class="page-header" style="display:flex; align-items:flex-start; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+    <div>
+      <h1>Reports &amp; Analytics</h1>
+      <p>Generate and export barangay reports</p>
+    </div>
+    <div style="display:flex; gap:10px; margin-top:10px;">
+      <button class="btn btn-outline">&#11015; Export PDF</button>
+      <button class="btn btn-outline">&#11015; Export Excel</button>
+    </div>
+  </div>
+
+  <div class="page-content">
+
+    <!-- 3 summary stat cards -->
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:18px;">
+      <div class="stat-card">
+        <div class="stat-label">&#128101; Total Population</div>
+        <div class="stat-number" style="color:#1a6278;">0</div>
+        <div class="stat-sub">0 with disabilities</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">&#127968; Total Households</div>
+        <div class="stat-number" style="color:#1a6278;">0</div>
+        <div class="stat-sub">Avg. 0 members per household</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">&#127963; Infrastructure</div>
+        <div class="stat-number" style="color:#1a6278;">0</div>
+        <div class="stat-sub">Buildings and facilities</div>
+      </div>
+    </div>
+
+    <!-- Charts row 1 -->
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Population by Age Group</div>
+        <div class="card-subtitle">Distribution of residents across age ranges</div>
+        <div class="chart-area">
+          <span>&#128202;</span>
+          Chart will appear once residents are added
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">Gender Distribution</div>
+        <div class="card-subtitle">Population breakdown by gender</div>
+        <div class="chart-area">
+          <span>&#9898;</span>
+          Chart will appear once residents are added
+        </div>
+      </div>
+    </div>
+
+    <!-- Charts row 2 -->
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Livelihood Distribution</div>
+        <div class="card-subtitle">Top occupations in the barangay</div>
+        <div class="chart-area">
+          <span>&#128188;</span>
+          Chart will appear once residents are added
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">House Ownership</div>
+        <div class="card-subtitle">Breakdown by ownership type</div>
+        <div class="chart-area">
+          <span>&#127968;</span>
+          Chart will appear once residents are added
+        </div>
+      </div>
+    </div>
+
+    <!-- Charts row 3 -->
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">House Materials</div>
+        <div class="card-subtitle">Construction materials used</div>
+        <div class="chart-area">
+          <span>&#127963;</span>
+          Chart will appear once residents are added
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">Infrastructure by Type</div>
+        <div class="card-subtitle">Buildings and facilities breakdown</div>
+        <div class="chart-area">
+          <span>&#127970;</span>
+          Chart will appear once facilities are added
+        </div>
+      </div>
+    </div>
+
+    <!-- Charts row 4 -->
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Detailed Age Group Distribution</div>
+        <div class="card-subtitle">Population breakdown by specific age ranges</div>
+        <div class="chart-area">
+          <span>&#128202;</span>
+          Chart will appear once residents are added
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">Disability by Gender</div>
+        <div class="card-subtitle">Breakdown by gender and disability status</div>
+        <div class="chart-area">
+          <span>&#9898;</span>
+          Chart will appear once residents are added
+        </div>
+      </div>
+    </div>
+
+    <!-- Age group disability analysis -->
+    <div class="card">
+      <div class="card-title">Age Group Disability Analysis</div>
+      <div class="card-subtitle">Disability status breakdown for each age group</div>
+      <div class="chart-area" style="height:220px;">
+        <span>&#128202;</span>
+        Chart will appear once residents are added
+      </div>
+    </div>
+
+    <!-- Disaster Preparedness Report -->
+    <div class="card">
+      <div class="card-title">Disaster Preparedness Report</div>
+      <div class="card-subtitle">Evacuation centers and emergency facilities</div>
+      <div class="two-col" style="margin-bottom:0;">
+        <div>
+          <p style="font-size:12px; font-weight:700; color:#4a6a7a; margin-bottom:10px; text-transform:uppercase; letter-spacing:0.5px;">Evacuation Centers</p>
+          <div class="empty-state" style="padding:20px;">
+            <p style="font-size:12px;">No evacuation centers added yet.</p>
+          </div>
+        </div>
+        <div>
+          <p style="font-size:12px; font-weight:700; color:#4a6a7a; margin-bottom:10px; text-transform:uppercase; letter-spacing:0.5px;">Vulnerable Population</p>
+          <table class="data-table">
+            <tbody>
+              <tr><td>Persons with Disability</td> <td style="text-align:right;">0</td></tr>
+              <tr><td>Children (0–14)</td>          <td style="text-align:right;">0</td></tr>
+              <tr><td>Senior Citizens (60+)</td>    <td style="text-align:right;">0</td></tr>
+              <tr>
+                <td style="font-weight:700; border-top:1.5px solid #eaf2f6; padding-top:12px;">Total Vulnerable</td>
+                <td style="text-align:right; font-weight:800; border-top:1.5px solid #eaf2f6; padding-top:12px;">0</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
+
+
+residents.html
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barangay DataHub — Residents</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top navigation bar -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="btn-back">&#8592;</a>
+      <span class="topbar-badge">RESIDENTS</span>
+    </div>
+    <a href="profile.html" class="user-avatar">&#128100;</a>
+  </div>
+
+  <!-- Page title -->
+  <div class="page-header">
+    <h1>Residents</h1>
+    <p>Manage resident information and records</p>
+  </div>
+
+  <div class="page-content">
+    <div class="card">
+
+      <!-- Card header -->
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; flex-wrap:wrap; gap:12px;">
+        <div>
+          <div class="card-title">Resident List</div>
+          <div style="font-size:12px; color:#7a9aaa; margin-top:2px;">Total residents: <strong>0</strong></div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <div class="search-bar">
+            <span style="color:#a0b8c4; font-size:15px;">&#128269;</span>
+            <input type="text" placeholder="Search residents..." />
+          </div>
+          <button class="btn btn-primary" onclick="openModal('addModal')">&#43; Add Resident</button>
+        </div>
+      </div>
+
+      <!-- Empty state — no residents yet -->
+      <div class="empty-state" style="padding: 60px 20px;">
+        <div class="empty-icon">&#128101;</div>
+        <p style="font-size:15px; font-weight:600; color:#4a6a7a; margin-bottom:6px;">No residents added yet</p>
+        <p style="font-size:13px;">Click <strong>+ Add Resident</strong> to start building the resident list.</p>
+      </div>
+
+      <!-- Table (shown once data exists) — hidden by default -->
+      <table class="data-table" id="residentTable" style="display:none;">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Household</th>
+            <th>Livelihood</th>
+            <th>Disability</th>
+            <th style="text-align:right;">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="residentBody">
+          <!-- Rows added dynamically -->
+        </tbody>
+      </table>
+
+    </div>
+  </div>
+
+
+  <!-- =============================================
+       ADD RESIDENT MODAL
+       ============================================= -->
+  <div class="modal-overlay" id="addModal">
+    <div class="modal-box">
+
+      <div class="modal-header">
+        <div>
+          <h2>Add New Resident</h2>
+          <p>Enter the resident's information below.</p>
+        </div>
+        <button class="modal-close" onclick="closeModal('addModal')">&#10005;</button>
+      </div>
+
+      <div class="form-row">
+        <label>Name</label>
+        <div class="form-field"><input type="text" id="add-name" placeholder="Full name" /></div>
+      </div>
+      <div class="form-row">
+        <label>Birth Date</label>
+        <div class="form-field"><input type="date" id="add-bdate" /></div>
+      </div>
+      <div class="form-row">
+        <label>Gender</label>
+        <div class="form-field">
+          <select id="add-gender">
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Household<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select id="add-household">
+            <option value="">None</option>
+            <option>HH-001</option><option>HH-002</option>
+            <option>HH-003</option><option>HH-004</option><option>HH-005</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Livelihood<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select id="add-livelihood">
+            <option value="">None</option>
+            <option>Farming</option><option>Teaching</option><option>Student</option>
+            <option>Construction</option><option>Small Business</option>
+            <option>Retail</option><option>Healthcare</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>House Material<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select>
+            <option value="">None</option>
+            <option>Concrete</option><option>Wood</option><option>Mixed</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>House Ownership<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select>
+            <option value="">None</option>
+            <option>Owned</option><option>Rented</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Disability</label>
+        <div class="form-field">
+          <label class="check-row"><input type="checkbox" id="add-disability" /> Has disability</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>LGBTQ Type<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select>
+            <option value="">None</option>
+            <option>Gay</option><option>Lesbian</option>
+            <option>Bisexual</option><option>Transgender</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Labor Force</label>
+        <div class="form-field">
+          <label class="check-row"><input type="checkbox" /> Is in labor force</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Unemployed</label>
+        <div class="form-field">
+          <label class="check-row"><input type="checkbox" /> Is unemployed</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>OFW</label>
+        <div class="form-field">
+          <label class="check-row"><input type="checkbox" /> Is OFW</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Solo Parent</label>
+        <div class="form-field">
+          <label class="check-row"><input type="checkbox" /> Is solo parent</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Indigenous</label>
+        <div class="form-field">
+          <label class="check-row"><input type="checkbox" /> Is indigenous</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Civil Status<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select>
+            <option value="">None</option>
+            <option>Single</option><option>Married</option><option>Widowed</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Citizenship<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select>
+            <option>Filipino</option><option>Foreigner</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-outline" onclick="closeModal('addModal')">Cancel</button>
+        <button class="btn btn-primary" onclick="addResident()">Add Resident</button>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- =============================================
+       EDIT RESIDENT MODAL
+       ============================================= -->
+  <div class="modal-overlay" id="editModal">
+    <div class="modal-box">
+
+      <div class="modal-header">
+        <div>
+          <h2>Edit Resident</h2>
+          <p>Update the resident's information below.</p>
+        </div>
+        <button class="modal-close" onclick="closeModal('editModal')">&#10005;</button>
+      </div>
+
+      <div class="form-row">
+        <label>Name</label>
+        <div class="form-field"><input type="text" placeholder="Full name" /></div>
+      </div>
+      <div class="form-row">
+        <label>Birth Date</label>
+        <div class="form-field"><input type="date" /></div>
+      </div>
+      <div class="form-row">
+        <label>Gender</label>
+        <div class="form-field">
+          <select><option>Male</option><option>Female</option></select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Household<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select>
+            <option value="">None</option>
+            <option>HH-001</option><option>HH-002</option>
+            <option>HH-003</option><option>HH-004</option><option>HH-005</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Livelihood<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select>
+            <option value="">None</option>
+            <option>Farming</option><option>Teaching</option><option>Student</option>
+            <option>Construction</option><option>Small Business</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>House Material<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select><option value="">None</option><option>Concrete</option><option>Wood</option><option>Mixed</option></select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>House Ownership<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select><option value="">None</option><option>Owned</option><option>Rented</option></select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Disability</label>
+        <div class="form-field">
+          <label class="check-row"><input type="checkbox" /> Has disability</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>LGBTQ Type<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select><option value="">None</option><option>Gay</option><option>Lesbian</option><option>Bisexual</option><option>Transgender</option></select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Labor Force</label>
+        <div class="form-field"><label class="check-row"><input type="checkbox" /> Is in labor force</label></div>
+      </div>
+      <div class="form-row">
+        <label>Unemployed</label>
+        <div class="form-field"><label class="check-row"><input type="checkbox" /> Is unemployed</label></div>
+      </div>
+      <div class="form-row">
+        <label>OFW</label>
+        <div class="form-field"><label class="check-row"><input type="checkbox" /> Is OFW</label></div>
+      </div>
+      <div class="form-row">
+        <label>Solo Parent</label>
+        <div class="form-field"><label class="check-row"><input type="checkbox" /> Is solo parent</label></div>
+      </div>
+      <div class="form-row">
+        <label>Indigenous</label>
+        <div class="form-field"><label class="check-row"><input type="checkbox" /> Is indigenous</label></div>
+      </div>
+      <div class="form-row">
+        <label>Civil Status<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select><option value="">None</option><option>Single</option><option>Married</option><option>Widowed</option></select>
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Citizenship<span class="optional">(Optional)</span></label>
+        <div class="form-field">
+          <select><option>Filipino</option><option>Foreigner</option></select>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-outline" onclick="closeModal('editModal')">Cancel</button>
+        <button class="btn btn-primary">Update Resident</button>
+      </div>
+
+    </div>
+  </div>
+
+
+  <script>
+    /* Open / close modal */
+    function openModal(id) {
+      document.getElementById(id).classList.add('open');
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+    /* Close modal when clicking the dark overlay */
+    document.querySelectorAll('.modal-overlay').forEach(function(el) {
+      el.addEventListener('click', function(e) {
+        if (e.target === el) el.classList.remove('open');
+      });
+    });
+
+    /* Simple add-resident to table demo */
+    function addResident() {
+      var name       = document.getElementById('add-name').value.trim();
+      var bdate      = document.getElementById('add-bdate').value;
+      var gender     = document.getElementById('add-gender').value;
+      var household  = document.getElementById('add-household').value || 'N/A';
+      var livelihood = document.getElementById('add-livelihood').value || 'N/A';
+      var disability = document.getElementById('add-disability').checked ? 'Yes' : 'No';
+
+      if (!name) { alert('Please enter the resident\'s name.'); return; }
+
+      /* Calculate age from birth date */
+      var age = '—';
+      if (bdate) {
+        var today = new Date();
+        var birth = new Date(bdate);
+        age = Math.floor((today - birth) / (365.25 * 24 * 60 * 60 * 1000));
+      }
+
+      /* Show the table (hide empty state) */
+      document.querySelector('.empty-state').style.display = 'none';
+      document.getElementById('residentTable').style.display = 'table';
+
+      /* Add a new row */
+      var row = document.createElement('tr');
+      row.innerHTML =
+        '<td>' + name + '</td>' +
+        '<td>' + age + '</td>' +
+        '<td>' + gender + '</td>' +
+        '<td class="' + (household === 'N/A' ? 'text-muted' : '') + '">' + household + '</td>' +
+        '<td class="' + (livelihood === 'N/A' ? 'text-muted' : '') + '">' + livelihood + '</td>' +
+        '<td>' + disability + '</td>' +
+        '<td><div class="action-icons">' +
+          '<button class="icon-btn icon-edit" onclick="openModal(\'editModal\')">&#9998;</button>' +
+          '<button class="icon-btn icon-delete" onclick="this.closest(\'tr\').remove()">&#128465;</button>' +
+        '</div></td>';
+      document.getElementById('residentBody').appendChild(row);
+
+      closeModal('addModal');
+    }
+  </script>
+
+</body>
+</html>
+
+
+settings.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barangay DataHub — Settings</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="btn-back">&#8592;</a>
+      <span class="topbar-badge">SETTINGS</span>
+    </div>
+    <a href="profile.html" class="user-avatar">&#128100;</a>
+  </div>
+
+  <div class="page-header">
+    <h1>Settings</h1>
+    <p>Manage system settings and configuration</p>
+  </div>
+
+  <div class="page-content">
+
+    <div class="tab-bar">
+      <button class="tab-btn active" onclick="showTab('profile', this)">Barangay Profile</button>
+      <button class="tab-btn" onclick="showTab('users', this)">User Management</button>
+      <button class="tab-btn" onclick="showTab('backup', this)">Backup &amp; Export</button>
+    </div>
+
+
+    <!-- BARANGAY PROFILE TAB -->
+    <div id="tab-profile">
+
+      <div class="card">
+        <div class="card-title">Barangay Profile Information</div>
+        <div class="card-subtitle">Edit the vision, mission, and goals of your barangay</div>
+
+        <label class="settings-label">Vision</label>
+        <textarea class="settings-field" rows="3" placeholder="Enter barangay vision statement..."></textarea>
+
+        <label class="settings-label">Mission</label>
+        <textarea class="settings-field" rows="3" placeholder="Enter barangay mission statement..."></textarea>
+
+        <label class="settings-label">Goals</label>
+        <textarea class="settings-field" rows="3" placeholder="Enter barangay goals..."></textarea>
+
+        <button class="btn btn-primary">&#128190; Save Changes</button>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Barangay Information</div>
+        <div class="card-subtitle">Basic information about your barangay</div>
+
+        <div class="settings-grid">
+          <div>
+            <label class="settings-label">Barangay Name</label>
+            <input class="settings-field" type="text" placeholder="Enter barangay name" />
+          </div>
+          <div>
+            <label class="settings-label">Municipality / City</label>
+            <input class="settings-field" type="text" placeholder="Enter municipality or city" />
+          </div>
+          <div>
+            <label class="settings-label">Province</label>
+            <input class="settings-field" type="text" placeholder="Enter province" />
+          </div>
+          <div>
+            <label class="settings-label">Region</label>
+            <input class="settings-field" type="text" placeholder="Enter region" />
+          </div>
+        </div>
+
+        <button class="btn btn-primary" style="margin-top:4px;">&#128190; Save Changes</button>
+      </div>
+
+    </div>
+
+
+    <!-- USER MANAGEMENT TAB -->
+    <div id="tab-users" style="display:none;">
+
+      <div class="card">
+        <div class="card-title">User Management</div>
+        <div class="card-subtitle">Manage system users and their roles</div>
+
+        <div class="inline-form" style="margin-bottom:18px;">
+          <div class="inline-form-group">
+            <label>Username</label>
+            <input type="text" placeholder="Enter username" />
+          </div>
+          <div class="inline-form-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter password" />
+          </div>
+          <div class="inline-form-group">
+            <label>Role</label>
+            <select>
+              <option>Captain</option>
+              <option>Secretary</option>
+              <option>Health Worker</option>
+            </select>
+          </div>
+          <button class="btn btn-primary">&#43; Add User</button>
+        </div>
+
+        <div class="empty-state">
+          <div class="empty-icon">&#128100;</div>
+          <p>No users added yet.<br/>Use the form above to create the first account.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Role Permissions</div>
+        <div class="card-subtitle">Overview of role-based access control</div>
+
+        <div class="role-box">
+          <div class="role-name">&#128081; Captain</div>
+          <p>Full system access including user management, all modules, and system settings.</p>
+        </div>
+        <div class="role-box">
+          <div class="role-name">&#128196; Secretary</div>
+          <p>Access to residents, facilities, institutions, and reports. Can add, edit, and delete records.</p>
+        </div>
+        <div class="role-box">
+          <div class="role-name">&#129658; Health Worker</div>
+          <p>Access to residents module and health-related reports. Can view and update health information.</p>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- BACKUP & EXPORT TAB -->
+    <div id="tab-backup" style="display:none;">
+
+      <div class="card">
+        <div class="card-title">Backup &amp; Data Export</div>
+        <div class="card-subtitle">Create backups and export system data</div>
+
+        <div class="two-col">
+          <div class="card" style="border:1.5px solid #eaf2f6;">
+            <div style="font-size:22px; margin-bottom:10px;">&#128190;</div>
+            <div style="font-weight:700; margin-bottom:5px;">Create Backup</div>
+            <div style="font-size:12px; color:#7a9aaa; margin-bottom:16px; line-height:1.5;">Export all system data to a backup file for safekeeping.</div>
+            <button class="btn btn-primary" style="width:100%; justify-content:center;">&#11015; Create Backup</button>
+          </div>
+          <div class="card" style="border:1.5px solid #eaf2f6;">
+            <div style="font-size:22px; margin-bottom:10px;">&#128230;</div>
+            <div style="font-weight:700; margin-bottom:5px;">Restore Backup</div>
+            <div style="font-size:12px; color:#7a9aaa; margin-bottom:16px; line-height:1.5;">Import data from a previously created backup file.</div>
+            <button class="btn btn-outline" style="width:100%; justify-content:center;">&#11014; Import Backup</button>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <p style="font-size:14px; font-weight:700; color:#1a3a4a; margin-bottom:12px;">Export Options</p>
+        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px;">
+          <button class="btn btn-outline" style="justify-content:center;">&#11015; Export Residents</button>
+          <button class="btn btn-outline" style="justify-content:center;">&#11015; Export Facilities</button>
+          <button class="btn btn-outline" style="justify-content:center;">&#11015; Export Institutions</button>
+        </div>
+
+        <div class="notes-box">
+          <div class="notes-title">&#9888;&#65039; Important Notes</div>
+          <ul>
+            <li>Backups include all system data (residents, facilities, institutions, etc.)</li>
+            <li>Store backup files securely and regularly</li>
+            <li>Restoring a backup will overwrite current data</li>
+            <li>Only administrators (Captain) can create and restore backups</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+    function showTab(name, btn) {
+      ['profile','users','backup'].forEach(function(t) {
+        document.getElementById('tab-' + t).style.display = 'none';
+      });
+      document.getElementById('tab-' + name).style.display = 'block';
+      document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
+
+style.css
+/* =============================================
+   BARANGAY DATAHUB — GLOBAL STYLESHEET
+   All pages link to this file
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* --- Reset --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- Base --- */
+body {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-size: 14px;
+  background-color: #e8f4f8;
+  color: #1a3a4a;
+  min-height: 100vh;
+}
+
+/* =============================================
+   BUTTONS
+   ============================================= */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  letter-spacing: 0.3px;
+}
+
+/* Dark teal — primary action */
+.btn-primary {
+  background: linear-gradient(135deg, #1a6278, #0f4a5e);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(26, 98, 120, 0.3);
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, #145268, #0a3e50);
+  box-shadow: 0 6px 16px rgba(26, 98, 120, 0.4);
+  transform: translateY(-1px);
+}
+
+/* White outlined — secondary action */
+.btn-outline {
+  background: #fff;
+  color: #1a6278;
+  border: 1.5px solid #c5d8e0;
+}
+.btn-outline:hover {
+  background: #f0f8fc;
+  border-color: #1a6278;
+  transform: translateY(-1px);
+}
+
+/* Red — danger action */
+.btn-danger {
+  background: linear-gradient(135deg, #e05252, #c03030);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(224, 82, 82, 0.3);
+}
+.btn-danger:hover {
+  transform: translateY(-1px);
+}
+
+/* =============================================
+   FORM INPUTS
+   ============================================= */
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #d0e4ec;
+  border-radius: 9px;
+  font-size: 13px;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  color: #1a3a4a;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1a6278;
+  box-shadow: 0 0 0 3px rgba(26, 98, 120, 0.1);
+}
+input::placeholder,
+textarea::placeholder {
+  color: #b0c4ce;
+}
+
+/* =============================================
+   TOP NAVIGATION BAR
+   ============================================= */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 28px;
+  background: #fff;
+  border-bottom: 2px solid #1a6278;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(26, 98, 120, 0.08);
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Circle back arrow */
+.btn-back {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #1a6278;
+  background: transparent;
+  color: #1a6278;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.btn-back:hover {
+  background: #1a6278;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Page name pill */
+.topbar-badge {
+  background: linear-gradient(135deg, #1a6278, #0f4a5e);
+  color: #fff;
+  padding: 8px 22px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* User avatar — clickable, links to profile */
+.user-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e8f4f8;
+  border: 2px solid #c5d8e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1a6278;
+  font-size: 17px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.user-avatar:hover {
+  background: #1a6278;
+  color: #fff;
+  border-color: #1a6278;
+}
+
+/* =============================================
+   PAGE HEADER
+   ============================================= */
+
+.page-header {
+  padding: 28px 28px 14px;
+}
+.page-header h1 {
+  font-size: 27px;
+  font-weight: 800;
+  color: #1a3a4a;
+  letter-spacing: -0.5px;
+}
+.page-header p {
+  font-size: 13px;
+  color: #7a9aaa;
+  margin-top: 4px;
+  font-weight: 400;
+}
+
+/* =============================================
+   MAIN CONTENT AREA
+   ============================================= */
+
+.page-content {
+  padding: 0 28px 50px;
+}
+
+/* =============================================
+   WHITE CARD
+   ============================================= */
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 12px rgba(26, 98, 120, 0.06);
+  border: 1px solid #eaf2f6;
+}
+.card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a3a4a;
+  margin-bottom: 3px;
+}
+.card-subtitle {
+  font-size: 12px;
+  color: #7a9aaa;
+  margin-bottom: 18px;
+}
+
+/* =============================================
+   STAT CARDS — DASHBOARD (4-column)
+   ============================================= */
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.stat-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(26, 98, 120, 0.06);
+  border: 1px solid #eaf2f6;
+  position: relative;
+  overflow: hidden;
+}
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #1a6278, #3a9abc);
+}
+.stat-card .stat-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #7a9aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+.stat-card .stat-number {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a3a4a;
+  margin-bottom: 5px;
+  letter-spacing: -1px;
+}
+.stat-card .stat-sub {
+  font-size: 11px;
+  color: #7a9aaa;
+}
+
+/* =============================================
+   TWO-COLUMN LAYOUT
+   ============================================= */
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+/* =============================================
+   DATA TABLE
+   ============================================= */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.data-table thead th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: #7a9aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 9px 12px;
+  border-bottom: 1.5px solid #eaf2f6;
+  background: #f8fcfe;
+}
+.data-table thead th:first-child { border-radius: 8px 0 0 0; }
+.data-table thead th:last-child  { border-radius: 0 8px 0 0; }
+.data-table tbody td {
+  padding: 11px 12px;
+  font-size: 13px;
+  color: #1a3a4a;
+  border-bottom: 1px solid #f0f8fc;
+}
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.data-table tbody tr:hover td {
+  background: #f8fcfe;
+}
+
+/* N/A muted text */
+.text-muted {
+  color: #c0d4dc;
+  font-style: italic;
+}
+
+/* Edit & Delete icon buttons */
+.action-icons {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+.icon-btn {
+  background: none;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 5px 8px;
+  border-radius: 7px;
+  transition: all 0.15s;
+}
+.icon-edit {
+  color: #7a9aaa;
+}
+.icon-edit:hover {
+  background: #eaf2f6;
+  border-color: #c5d8e0;
+  color: #1a6278;
+}
+.icon-delete {
+  color: #e05252;
+}
+.icon-delete:hover {
+  background: #fde8e8;
+  border-color: #f5b8b8;
+}
+
+/* =============================================
+   STATUS BADGES
+   ============================================= */
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+.badge-green  { background: #e0f5e8; color: #1a7a35; }
+.badge-yellow { background: #fef8e0; color: #9a7010; }
+.badge-red    { background: #fde8e8; color: #c03030; }
+.badge-blue   { background: #e0eef8; color: #1a4878; }
+
+/* =============================================
+   TAB BAR
+   ============================================= */
+
+.tab-bar {
+  display: flex;
+  background: #c8e0ea;
+  border-radius: 50px;
+  padding: 5px;
+  margin-bottom: 18px;
+  gap: 4px;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.06);
+}
+.tab-btn {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 45px;
+  background: transparent;
+  color: #1a3a4a;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+.tab-btn.active {
+  background: #fff;
+  font-weight: 700;
+  color: #1a6278;
+  box-shadow: 0 2px 8px rgba(26, 98, 120, 0.12);
+}
+.tab-btn:hover:not(.active) {
+  background: rgba(255,255,255,0.5);
+}
+
+/* =============================================
+   INLINE ADD FORM (inside cards)
+   ============================================= */
+
+.inline-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  background: #f4fafc;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  border: 1px solid #eaf2f6;
+}
+.inline-form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 110px;
+}
+.inline-form-group label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #7a9aaa;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+/* =============================================
+   MODAL
+   ============================================= */
+
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 30, 50, 0.4);
+  backdrop-filter: blur(3px);
+  z-index: 200;
+  align-items: center;
+  justify-content: center;
+}
+.modal-overlay.open {
+  display: flex;
+}
+.modal-box {
+  background: #fff;
+  border-radius: 18px;
+  padding: 32px;
+  width: 600px;
+  max-width: 95vw;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(10, 30, 50, 0.2);
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1.5px solid #eaf2f6;
+}
+.modal-header h2 {
+  font-size: 19px;
+  font-weight: 800;
+  color: #1a3a4a;
+  letter-spacing: -0.3px;
+}
+.modal-header p {
+  font-size: 12px;
+  color: #7a9aaa;
+  margin-top: 4px;
+}
+.modal-close {
+  background: #f0f6fa;
+  border: none;
+  font-size: 16px;
+  color: #7a9aaa;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+}
+.modal-close:hover {
+  background: #fde8e8;
+  color: #e05252;
+}
+
+/* Form rows inside modal */
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+  gap: 14px;
+}
+.form-row label {
+  width: 145px;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a6a7a;
+  text-align: right;
+}
+.form-row label .optional {
+  font-size: 10px;
+  color: #b0c4ce;
+  display: block;
+  font-weight: 400;
+}
+.form-row .form-field {
+  flex: 1;
+}
+
+/* Checkbox inside form */
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  color: #1a3a4a;
+  cursor: pointer;
+}
+.check-row input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #1a6278;
+  cursor: pointer;
+}
+
+/* Modal footer */
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1.5px solid #eaf2f6;
+}
+
+/* =============================================
+   SEARCH BAR
+   ============================================= */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1.5px solid #d0e4ec;
+  border-radius: 10px;
+  padding: 8px 14px;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+.search-bar:focus-within {
+  border-color: #1a6278;
+  box-shadow: 0 0 0 3px rgba(26, 98, 120, 0.08);
+}
+.search-bar input {
+  border: none;
+  outline: none;
+  box-shadow: none;
+  font-size: 13px;
+  color: #1a3a4a;
+  width: 200px;
+  padding: 0;
+}
+
+/* =============================================
+   SETTINGS FIELDS
+   ============================================= */
+
+.settings-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #7a9aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+  display: block;
+}
+.settings-field {
+  border: 1.5px solid #d0e4ec;
+  border-radius: 9px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  color: #1a3a4a;
+  background: #f8fcfe;
+  width: 100%;
+  margin-bottom: 16px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.settings-field:focus {
+  border-color: #1a6278;
+  box-shadow: 0 0 0 3px rgba(26, 98, 120, 0.1);
+  background: #fff;
+}
+.settings-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* =============================================
+   ROLE PERMISSION BOXES (Settings)
+   ============================================= */
+
+.role-box {
+  background: #f4fafc;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 10px;
+  border: 1px solid #eaf2f6;
+}
+.role-box .role-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a3a4a;
+  margin-bottom: 5px;
+}
+.role-box p {
+  font-size: 12px;
+  color: #7a9aaa;
+  line-height: 1.5;
+}
+
+/* =============================================
+   IMPORTANT NOTES BOX (Backup page)
+   ============================================= */
+
+.notes-box {
+  background: #fffcec;
+  border: 1.5px solid #f0d868;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 16px;
+}
+.notes-box .notes-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #9a7a00;
+  margin-bottom: 10px;
+}
+.notes-box ul {
+  padding-left: 18px;
+}
+.notes-box ul li {
+  font-size: 12px;
+  color: #9a7a00;
+  margin-bottom: 5px;
+  line-height: 1.5;
+}
+
+/* =============================================
+   CHART PLACEHOLDER (Reports page)
+   ============================================= */
+
+.chart-area {
+  background: linear-gradient(135deg, #f0f8fc, #e8f4f8);
+  border-radius: 10px;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #a0b8c4;
+  font-size: 13px;
+  margin-top: 10px;
+  border: 1.5px dashed #c8dce4;
+  gap: 8px;
+}
+.chart-area span {
+  font-size: 28px;
+}
+
+/* =============================================
+   EMPTY STATE (tables with no data)
+   ============================================= */
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #a0b8c4;
+}
+.empty-state .empty-icon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+.empty-state p {
+  font-size: 13px;
+}
+
+/* =============================================
+   DIVIDER LINE
+   ============================================= */
+
+.divider {
+  height: 1px;
+  background: #eaf2f6;
+  margin: 18px 0;
+}
+
+
+
+
+
+
+
+
+
+
